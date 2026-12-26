@@ -15,7 +15,7 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
   <img
     alt="Garnet Fusion"
     width="250"
-    src="https://github.com/dandat309/dandat309/blob/main/src/Garnet_Fusion.gif?raw=true"
+    src="./src/Garnet_Fusion.gif"
   />
 </p>
 <h3 align="left">Connect with me!</h3>
