@@ -52,7 +52,7 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 <br/>
 <br/>
 
-<h2 align="center">📊 GitHub Statistics</h2>
+<h3 align="center"> GitHub Stats</h3>
 
 <div align="center">
   <img
