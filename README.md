@@ -11,7 +11,12 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 
 #
 
-<img align="right" alt="Garnet Fusion" height="190px" src="./src/Garnet_Fusion.gif">
+<img
+  align="right"
+  alt="Garnet Fusion"
+  height="190"
+  src="https://raw.githubusercontent.com/dandat309/dandat309/main/src/Garnet_Fusion.gif"
+/>
 
 <h3 align="left">Connect with me!</h3>
 
@@ -50,8 +55,12 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 <br/>
 <br/>
 
-<h3 align="center"> GitHub Stats</h3>
 #
+
+<h3 align="center"> GitHub Stats</h3>
+
+#
+
 <p>
    <img
     align="left" 
