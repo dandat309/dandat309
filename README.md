@@ -11,7 +11,7 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 
 #
 
-<img align="right" alt="" height="190px" src="src/3182e579d9e985daa8168ea729da7cba.gif">
+<img align="right" alt="" height="190px" src="src/file.gif">
 
 <h3 align="left">Connect with me!</h3>
 
