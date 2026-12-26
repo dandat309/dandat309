@@ -14,8 +14,13 @@ Me chamo David Belfort e sou formado pelo NAVE (Núcleo Avançado em Educação)
 
 <h3 align="left">Connect with me!</h3>
 
-[![E-mail](https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF)](mailto:davidbelfort8028@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF)](https://www.linkedin.com/in/david-belfort-sizario-bb55a8298/)
+<a href="mailto:davidbelfort8028@gmail.com" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF" alt="E-mail">
+</a>
+
+<a href="https://www.linkedin.com/in/david-belfort-sizario-bb55a8298/" target="_blank" rel="noopener noreferrer">
+  <img src="https://img.shields.io/badge/-LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=FF00F6&color:FFF" alt="LinkedIn">
+</a>
 
 <h3 align="left">My Stack ~</h3>
 
