@@ -11,7 +11,13 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 
 #
 
-<img align= "right" alt="" height="190px" src="src/KKKK.gif">
+<img
+  align="right"
+  alt="Garnet Fusion"
+  height="190"
+  src="./src/KKKK.gif"
+  style="border: 2px solid red; border-radius: 10px;"
+/>
 
   <h3 align="left">Connect with me!</h3>
 
