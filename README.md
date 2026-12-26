@@ -52,25 +52,21 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 <br/>
 <br/>
 
-<h3 align="left">GitHub Stats</h3>
+<h2 align="center">📊 GitHub Statistics</h2>
 
-<p>
-  <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
-   src="https://github-readme-stats-two-omega-43.vercel.app/api?username=paulopontodev&show_icons=true&theme=tokyonight&locale=pt-br&commits_year=2026&hide=contribs&cache_seconds=21600&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&custom_title=My%20GitHub%20Statistics"
+<div align="center">
+  <img
+    height="180em"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api?username=dandat309&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=70A5FD&text_color=C9D1D9&icon_color=70A5FD&ring_color=70A5FD&include_all_commits=true"
+    alt="GitHub Statistics"
   />
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=dandat309&layout=compact&custom_title=Stack&langs_count=8&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=ffffff&ring_color=ffffff" 
+  <img
+    height="180em"
+    src="https://github-readme-stats-two-omega-43.vercel.app/api/top-langs/?username=dandat309&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=70A5FD&text_color=C9D1D9"
+    alt="Most Used Languages"
   />
-
-</p>
+</div>
 
 <picture align="center">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dandat309/dandat309/output/github-contribution-grid-snake-dark.svg">
