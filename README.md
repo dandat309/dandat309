@@ -1,16 +1,17 @@
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+Welcome+to+my+profile!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=F1F1F1&center=true&vCenter=true&random=false&width=524&lines=%E2%8A%B9+OII,+Bem+Vindo+Ao+Meu+Perfil!+%CB%99%E1%B5%95%CB%99+%E2%8A%B9+" alt="Typing SVG">
   </a>
 </div>
 
 #
 
-Me chamo David Belfort e sou formado pelo NAVE (Núcleo Avançado em Educação), onde concluí o Ensino Médio Técnico em Desenvolvimento Full Stack e Programação de Jogos. Tenho interesse em desenvolvimento de software, criação de aplicações e tecnologias digitais. Gosto de aprender novas tecnologias, desenvolver projetos e transformar ideias em soluções através da programação.
+Me chamo David Belfort, tenho 18 anos e sou formado pelo Colégio Estadual José Leite Lopes – NAVE (Núcleo Avançado em Educação), onde concluí o Ensino Médio integrado ao curso técnico em Desenvolvimento Full Stack e Programação de Jogos Digitais.
+Tenho interesse em desenvolvimento de software, Game Development e Back-End, e pretendo cursar Engenharia de Software. Gosto de explorar novas tecnologias, desenvolver projetos e transformar o conhecimento que adquiro em soluções  que possam ajudar grupos de pessoas e resolver problemas.
 
 #
 
-<img align="right" alt="" height="190px" src="./src/edgerunners.gif">
+<img align="right" alt="" height="190px" src=".src/Garnet_Fusion.gif">
 
 <h3 align="left">Connect with me!</h3>
 
