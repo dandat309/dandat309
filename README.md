@@ -12,8 +12,8 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 #
 
 <img alt=""  style="padding-left: 100px;" height="190px" src="src/KKKK.gif">
-
-<h3 align="left">Connect with me!</h3>
+<div align= "left">
+  <h3 align="left">Connect with me!</h3>
 
 <a href="mailto:davidbelfort8028@gmail.com" target="_blank" rel="noopener noreferrer">
   <img src="https://img.shields.io/badge/-Email-000?style=for-the-badge&logo=microsoft-outlook&logoColor=FF00F6&color:FFF" alt="E-mail">
@@ -46,6 +46,8 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 <img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" />
 
 <img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" />
+
+</div>
 
 <br/>
 <br/>
