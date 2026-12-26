@@ -11,13 +11,13 @@ Tenho interesse em desenvolvimento de software, Game Development e Back-End, e p
 
 #
 
-<img
-  align="right"
-  alt="Garnet Fusion"
-  height="190"
-  src="https://raw.githubusercontent.com/dandat309/dandat309/main/src/Garnet_Fusion.gif"
-/>
-
+<p align="right">
+  <img
+    alt="Garnet Fusion"
+    width="250"
+    src="https://github.com/dandat309/dandat309/blob/main/src/Garnet_Fusion.gif?raw=true"
+  />
+</p>
 <h3 align="left">Connect with me!</h3>
 
 <a href="mailto:davidbelfort8028@gmail.com" target="_blank" rel="noopener noreferrer">
